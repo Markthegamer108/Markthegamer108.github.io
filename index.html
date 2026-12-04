@@ -128,7 +128,7 @@
     <div class="rail"><b>05</b>Chess</div>
     <div>
       <h2>Nexarch</h2>
-      <p>Nexarch is a chess engine built from scratch. It's alpha-beta with an NNUE evaluation, magic bitboards and the usual search tricks, trained by self-play and graded by a panel of 32 engines. The goal is to beat Stockfish 19. It's not there yet, but Gen 3 is +300 Elo over Gen 2 and Gen 4 is training now.</p>
+      <p>Nexarch is a chess engine built from scratch. It's alpha-beta with an NNUE evaluation, magic bitboards and the usual search tricks. Its networks learn from games graded by a panel of 32 engines, plus Leela Chess Zero's training data and the Lichess evaluations. The goal is to beat Stockfish 19. It's not there yet: Gen 4 is +271 Elo over Gen 3 and scored 20% against full-strength Stockfish 19 in a short fast test. Gen 5 is in testing.</p>
       <div class="repo-meta" data-repo="nexarch">
         <span class="repo-vis pub">Public</span>
         <span><i class="lang" style="--lang:#3572a5"></i>Python</span>
@@ -139,7 +139,7 @@
       </div>
       <dl class="spec-list">
         <div><dt>Built with</dt><dd>C++20, Python, NNUE</dd></div>
-        <div><dt>Status</dt><dd>In development. Gen 3 is the current network; Gen 4 is training.</dd></div>
+        <div><dt>Status</dt><dd>In development. Gen 4 is the current network; Gen 5 is in testing.</dd></div>
         <div><dt>License</dt><dd>MIT for the engine. The one grading helper that loads Lc0 is GPL-3.0, and the 32 grading engines run as separate programs with their own licenses.</dd></div>
         <div><dt>Credits</dt><dd>32 grading engines, Leela Chess Zero, the Lichess evaluation database, and many tools and libraries. See CREDITS.md.</dd></div>
         <div><dt>Source</dt><dd><a href="https://github.com/Markthegamer108/nexarch">Markthegamer108/nexarch</a></dd></div>
