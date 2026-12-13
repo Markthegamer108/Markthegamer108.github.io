@@ -379,9 +379,10 @@ select{
     <h1>Your own audio,<br>on a tiptoi pen.</h1>
 
     <p class="lede">
-      RAVage turns an mp3, wav, m4a or flac into a <code>.rav</code> file the pen will
-      play, and turns stock <code>.rav</code> files back into <code>.ogg</code>. Both
-      directions run in this tab. Your file never reaches a server, and there's no ffmpeg.
+      RAVage turns an mp3, wav, m4a, flac, whatever the hell you've got into a
+      <code>.rav</code> file the pen will play, and turns stock <code>.rav</code> files
+      back into <code>.ogg</code>. Both directions run in this tab. Your file never
+      reaches a server, and there's no ffmpeg.
     </p>
 
     <div class="hero__note">
@@ -577,13 +578,13 @@ op <span class="n">3</span>  c ^ kb</pre>
       <h2>Ten years, then a firmware update</h2>
       <p>
         No side channels and no leaked keys. The whole thing was in a pen update
-        Ravensburger publishes on their own website.
+        Ravensburger publishes on their own website. Yeah, really.
       </p>
 
       <ol class="tl">
         <li>
           <b>The rabbit hole <em>2015 → 2025</em></b>
-          <p>Issue #115 closed in 2015 with the format declared unsolved. The guess was a per-pen secret on a chip, which would have made this impossible. Nobody looked again for a decade.</p>
+          <p>Issue #115 closed in 2015 with the format declared unsolved. The guess was a per-pen secret on a chip, which would have made this impossible. Nobody looked again for a decade. Fair enough.</p>
         </li>
         <li>
           <b>The firmware was just sitting there</b>
@@ -595,11 +596,11 @@ op <span class="n">3</span>  c ^ kb</pre>
         </li>
         <li>
           <b>The key was a string literal</b>
-          <p><code>"CommonI2"</code>, hardcoded, plus the table at <code>0xDBADC</code>. Every pen has it. There was never a per-pen secret to steal.</p>
+          <p><code>"CommonI2"</code>, hardcoded, plus the table at <code>0xDBADC</code>. Every pen has it. There was never a per-pen secret to steal. It's a fancy XOR, not cryptography.</p>
         </li>
         <li>
           <b>It round-tripped fine and the pen said no</b>
-          <p>The keystream index is payload-relative (<code>pos - 0x20</code>) but the op selector is absolute (<code>pos &amp; 3</code>). Getting that phase wrong shifted the whole stream by two bytes and the pen skipped the file silently. That cost a couple of days.</p>
+          <p>The keystream index is payload-relative (<code>pos - 0x20</code>) but the op selector is absolute (<code>pos &amp; 3</code>). Getting that phase wrong shifted the whole stream by two bytes and the pen skipped the file silently. That cost a couple of days. Annoying.</p>
         </li>
         <li>
           <b>Two quirks</b>
@@ -607,7 +608,7 @@ op <span class="n">3</span>  c ^ kb</pre>
         </li>
         <li>
           <b>Old MacDonald, Olchi, Drei Chinesen</b>
-          <p>All decrypted to clean <code>OggS</code>. Custom files play. Done.</p>
+          <p>All decrypted to clean <code>OggS</code>. Custom files play. Done. No idea why it took ten years.</p>
         </li>
       </ol>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Markthegamer108: Shroombrew, WiiWave, RAVage, RaspberrySoft, Nexarch, Wii Internet Channel with TLS and Photo Channel 2.0</title>
-<meta name="description" content="Seven hobby projects: a Wii Shop revival, a Nintendo WFC revival, a tiptoi audio converter, Windows drivers for the Raspberry Pi 5, a chess engine, a modern-TLS Wii Internet Channel, and a patched Wii Photo Channel.">
+<title>Markthegamer108 · stuff I've built</title>
+<meta name="description" content="Stuff Markthegamer108 builds: a Wii Shop revival, Nintendo WFC, a tiptoi audio converter, Windows on a Raspberry Pi, a chess engine, and patched Wii channels.">
 <meta name="theme-color" content="#0a0a0b">
 <meta name="color-scheme" content="dark">
 <meta name="google-site-verification" content="6Ea1DqhIRltL9ntr0jAxRYeOnjuvdR1SQRA4jJZ0wN4">
@@ -28,15 +28,15 @@
 
 <main id="top">
   <section class="wrap hero">
-    <h1>Multiple things I<br>built, <em>one</em> page for it all.</h1>
-    <p class="lede">Regardless of whether you're searching for a chess engine, a Wii Shop Channel, Wii WFC revivals, a raspberry pi windows port or even underrated kids' toys like the tiptoi pen, it's all here.</p>
+    <h1>Stuff I've built,<br>in <em>one</em> place.</h1>
+    <p class="lede">A Wii Shop revival, Nintendo WFC, a tiptoi converter, Windows on a Raspberry Pi, a chess engine, and a couple of patched Wii channels. Yeah, it's a lot. No, none of it is finished. Have a look.</p>
   </section>
 
   <section class="wrap sec" id="shroombrew">
     <div class="rail"><b>01</b>Wii</div>
     <div>
       <h2>Shroombrew</h2>
-      <p>Shroombrew is a fan-made revival of the Wii Shop Channel. The patched channel talks to Shroombrew's own server instead of Nintendo's, so a real Wii can browse the catalog and install titles again. The catalog has official WiiWare and Virtual Console games, homebrew and Flash games. Wii Points cards are made on the site, and there are community pages for friend codes, gifts and points history.</p>
+      <p>Nintendo killed the Wii Shop Channel in 2019. Shroombrew is a fan-made server that brings it back. You patch the channel, it talks to this server instead of Nintendo's, and a real Wii can browse the catalog and install titles again. Official WiiWare and Virtual Console games, homebrew, Flash games, free points cards, friend codes, gifts, the whole thing. It's free. The points aren't real money. Nintendo isn't involved, obviously.</p>
       <div class="repo-meta" data-repo="shroombrew">
         <span class="repo-vis pub">Public</span>
         <span><i class="lang" style="--lang:#00add8"></i>Go</span>
@@ -49,7 +49,7 @@
         <div><dt>Version</dt><dd>No tagged release yet; <code>main</code> is the current build (15 Nov 2026).</dd></div>
         <div><dt>Status</dt><dd>Live. Built for the original Wii; vWii on Wii U is untested.</dd></div>
         <div><dt>Server status</dt><dd><a class="status-pill" id="shroombrew-status" href="https://shroombrew.org/status.html" aria-live="polite"><i></i><span id="shroombrew-status-text">checking</span></a><span class="status-meta" id="shroombrew-status-meta"></span></dd></div>
-        <div><dt>Preview</dt><dd><a href="https://shop.shroombrew.org/">shop.shroombrew.org</a> — a preview of the new shop frontend</dd></div>
+        <div><dt>Preview</dt><dd><a href="https://shop.shroombrew.org/">shop.shroombrew.org</a>, a preview of the new shop frontend</dd></div>
         <div><dt>Source</dt><dd><a href="https://github.com/Markthegamer108/shroombrew">Markthegamer108/shroombrew</a></dd></div>
       </dl>
       <div class="acts"><a class="btn btn--solid" href="/shroombrew-info/">Read about it</a><a class="btn" href="https://github.com/Markthegamer108/shroombrew">Source</a></div>
@@ -60,7 +60,7 @@
     <div class="rail"><b>02</b>Nintendo WFC</div>
     <div>
       <h2>WiiWave</h2>
-      <p>WiiWave is a community revival for Nintendo WFC. It rewrites a disc image so the game talks to its own server instead of Nintendo's. Wii Chess is supported, Super Smash Bros. Brawl's patch is in testing, and Mario Kart Wii is next. The repo also has the weekly league, seasons and the server tooling behind them.</p>
+      <p>Nintendo WFC is dead. WiiWave is a community server that brings it back. It rewrites a disc image so the game talks to WiiWave's server instead of Nintendo's. Wii Chess works. Brawl is in testing. Mario Kart Wii is next. The repo also has the weekly league, seasons and the server tooling behind them. It's unfinished. Yeah, so what.</p>
       <div class="repo-meta" data-repo="WiiWave">
         <span class="repo-vis priv">Private</span>
         <span><i class="lang" style="--lang:#3572a5"></i>Python</span>
@@ -82,7 +82,7 @@
     <div class="rail"><b>03</b>tiptoi</div>
     <div>
       <h2>RAVage</h2>
-      <p>Converts mp3, wav, m4a or flac into the <code>.rav</code> files a Ravensburger tiptoi pen plays, and decrypts stock ones back to ogg. The converter runs in the browser, so nothing is uploaded. There are desktop builds too.</p>
+      <p>Turns mp3, wav, m4a, flac, whatever the hell you've got into the <code>.rav</code> files a Ravensburger tiptoi pen plays. It also decrypts stock files back to ogg. The converter runs in the browser, so nothing gets uploaded. There are desktop builds too.</p>
       <div class="repo-meta" data-repo="RAVage">
         <span class="repo-vis pub">Public</span>
         <span><i class="lang" style="--lang:#3572a5"></i>Python</span>
@@ -106,7 +106,7 @@
     <div class="rail"><b>04</b>Raspberry Pi</div>
     <div>
       <h2>RaspberrySoft</h2>
-      <p>Windows on a Raspberry Pi 5, built around the RP1 southbridge. It's a fleet of 20 KMDF drivers for the RP1 peripherals plus an imager that puts Windows 11 ARM64 on an SD card. The repo is private for now and slowly getting developed.</p>
+      <p>Windows on a Raspberry Pi 5, built around the RP1 southbridge. Twenty KMDF drivers for the RP1 peripherals, plus an imager that puts Windows 11 ARM64 on an SD card. The repo is private for now and coming along slowly. It's a hobby project, not a product.</p>
       <div class="repo-meta" data-repo="raspberrysoft-dev">
         <span class="repo-vis priv">Private</span>
         <span><i class="lang" style="--lang:#555555"></i>C</span>
@@ -128,7 +128,7 @@
     <div class="rail"><b>05</b>Chess</div>
     <div>
       <h2>Nexarch</h2>
-      <p>Nexarch is a chess engine built from scratch. It's alpha-beta with an NNUE evaluation, magic bitboards and the usual search tricks. Its networks learn from games graded by a panel of 32 engines, plus Leela Chess Zero's training data and the Lichess evaluations. The goal is to beat Stockfish 19. It's not there yet: Gen 4 is +271 Elo over Gen 3 and scored 20% against full-strength Stockfish 19 in a short fast test. Gen 5 is in testing.</p>
+      <p>A chess engine built from scratch. Alpha-beta, NNUE evaluation, magic bitboards, the usual search tricks. Its networks learn from games graded by a panel of engines, plus Leela Chess Zero's training data and the Lichess evaluations. The goal is to beat Stockfish 19. It's not there yet. Gen 4 is +271 Elo over Gen 3 and scored 20% against full-strength Stockfish 19 in a short fast test. Gen 5 is in testing. That's the whole story so far.</p>
       <div class="repo-meta" data-repo="nexarch">
         <span class="repo-vis pub">Public</span>
         <span><i class="lang" style="--lang:#3572a5"></i>Python</span>
@@ -152,7 +152,7 @@
     <div class="rail"><b>06</b>Internet</div>
     <div>
       <h2>Wii Internet Channel with TLS</h2>
-      <p>Wii Internet Channel with its real Opera 9.30 engine patched to speak modern HTTPS. TLS 1.2/1.3 with verified certificates are handled in-engine, with no proxy or server in the final design, and a QuickJS bridge renders modern JavaScript. Work in progress: HTTPS with a real CA bundle and TLS 1.3 verified in Dolphin, QuickJS rendering modern pages. Real-console testing is still pending.</p>
+      <p>The real Opera 9.30 engine from the Wii Internet Channel, patched to speak modern HTTPS. TLS 1.2 and 1.3 with real certificate checks run inside the channel, no proxy, and a QuickJS bridge handles modern JavaScript. HTTPS with a real CA bundle and TLS 1.3 is verified in Dolphin. A real Wii? Not tested yet. That's the next thing.</p>
       <div class="repo-meta" data-repo="internet-channel-tls">
         <span class="repo-vis priv">Private</span>
         <span><i class="lang" style="--lang:#555555"></i>C</span>
@@ -174,7 +174,7 @@
     <div class="rail"><b>07</b>Photo</div>
     <div>
       <h2>Photo Channel 2.0</h2>
-      <p>Patched original Wii Photo Channel v3 with expanded image and video format support. The unchanged Nintendo UI can browse and view more 2D formats (PNG, BMP, TGA, GIF, WebP, TIFF, ICO and more), plus animated GIF/WebM/MP4/H.264 playback through the original movie player. Work in progress: Dolphin-verified up to v18, real-hardware verification still pending.</p>
+      <p>The original Wii Photo Channel v3, patched to open more image formats (PNG, BMP, TGA, GIF, WebP, TIFF, ICO, and so on) and play animated GIF, WebM, MP4 and H.264 through the original movie player. The Nintendo UI stays exactly as it was. Up to v18 is verified in Dolphin. Real hardware hasn't been tested, so back up your NAND if you're feeling brave.</p>
       <div class="repo-meta" data-repo="photo-channel-2">
         <span class="repo-vis priv">Private</span>
         <span><i class="lang" style="--lang:#f34b7d"></i>C++</span>
