@@ -3,93 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shroombrew: the Wii Shop Channel, back online</title>
-<meta name="description" content="A fan-made revival of the Wii Shop Channel with official WiiWare and Virtual Console games, homebrew, Flash games, free Wii Points cards and community pages.">
-<meta name="theme-color" content="#0a0a0b">
-<meta name="color-scheme" content="dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a0a0b'/%3E%3Cpath d='M7 24V8h3.2l5.8 9.2L21.800 8H25v16h-3V13.400l-5.200 8.200h-1.600L10 13.400V24H7z' fill='%23ff6a3d'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/site.css">
+<meta name="color-scheme" content="light dark">
+<title>Shroombrew, a Wii Shop Channel revival</title>
+<meta name="description" content="A fan-made Wii Shop Channel for the original Wii with WiiWare, Virtual Console, homebrew and Flash games, and free Wii Points.">
+<link rel="canonical" href="https://markthegamer108.github.io/shroombrew-info/">
+<meta name="google-site-verification" content="6Ea1DqhIRltL9ntr0jAxRYeOnjuvdR1SQRA4jJZ0wN4">
+<link rel="icon" type="image/png" sizes="192x192" href="/shroombrew-info/icon.png">
+<link rel="stylesheet" href="/site.css?v=2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shroombrew, a Wii Shop Channel revival">
+<meta property="og:description" content="A fan-made Wii Shop Channel for the original Wii with WiiWare, Virtual Console, homebrew and Flash games, and free Wii Points.">
+<meta property="og:url" content="https://markthegamer108.github.io/shroombrew-info/">
 </head>
 <body>
-<header class="nav" id="nav">
-  <div class="wrap nav__in">
-    <a class="brand" href="/"><span class="brand__mark">M</span> Markthegamer108</a>
-    <nav class="nav__links" aria-label="Projects">
-      <a href="/shroombrew-info/" aria-current="page" style="color:var(--text)">Shroombrew</a>
-      <a href="/wiiwave/">WiiWave</a>
-      <a href="/ravage/">RAVage</a>
-      <a class="nav__repo" href="https://github.com/Markthegamer108">GitHub ↗</a>
-    </nav>
-  </div>
-</header>
+<div class="page">
+<nav class="top" aria-label="Projects">
+  <a href="/">Projects</a>
+  <a href="/shroombrew-info/" aria-current="page">Shroombrew</a>
+  <a href="/wiiwave/">WiiWave</a>
+  <a href="/ravage/">RAVage</a>
+  <a href="https://github.com/Markthegamer108">GitHub</a>
+</nav>
+<main>
+<h1>Shroombrew</h1>
+<p>Shroombrew is a fan-made revival of the Wii Shop Channel. The patched channel talks to Shroombrew's server instead of Nintendo's, so you can browse the shop on a real Wii and download games again. It has WiiWare, Virtual Console, homebrew and Flash games.</p>
+<p><a href="https://shroombrew.org/">Go to shroombrew.org</a>, <a href="https://shroombrew.org/install">install it</a>, or <a href="https://shop.shroombrew.org/">look at the shop in your browser</a>.</p>
 
-<main id="top">
-  <section class="wrap hero">
-    <h1>The Wii Shop Channel,<br><em>back online</em>.</h1>
-    <p class="lede">Shroombrew is a fan-made revival of the Wii Shop Channel. The patched channel talks to its own server instead of Nintendo's, so a real Wii can browse the catalog and install titles again. It has official WiiWare and Virtual Console games, homebrew and Flash games, and the points are free.</p>
-    <div class="acts"><a class="btn btn--solid" href="https://shroombrew.org/">Open shroombrew.org</a><a class="btn" href="https://shop.shroombrew.org/">Shop preview</a><a class="btn" href="https://github.com/Markthegamer108/shroombrew">Source</a></div>
-  </section>
+<h2>Wii Points</h2>
+<p>Points are free. You make a card on the website, worth 1000 to 5000 Wii Points, and type its code in on the Wii under Add Wii Points. Each card works once. Making one takes 15 seconds, and you can only have a few unused cards at a time.</p>
 
-  <section class="wrap sec">
-    <div class="rail"><b>01</b>Points</div>
-    <div>
-      <h2>Wii Points you make yourself</h2>
-      <p>On the website you press a button and get a card code. Cards are worth 1000 to 5000 Wii Points each and work once. On the Wii you choose Add Wii Points and type the code in. A new card takes 15 seconds, and each address can only hold a few unused ones, so nobody can flood it.</p>
-    </div>
-  </section>
+<h2>Linking your Wii</h2>
+<p>The Wii shows a code in the shop's settings. Type it in on the website to see your points history, friends and gifts there. The server doesn't store your Wii's ID numbers, only a keyed hash of them.</p>
 
-  <section class="wrap sec">
-    <div class="rail"><b>02</b>Your console</div>
-    <div>
-      <h2>One code ties a Wii to the site</h2>
-      <p>The shop asks the Wii who it is once per launch and keeps only a keyed hash of its identifiers. Settings on the Wii gives a code that works once. Typing it into the website lets the site show your points history, friends and gifts.</p>
-    </div>
-  </section>
+<h2>What it runs on</h2>
+<p>The original Wii. vWii on the Wii U is untested, so make a backup first if you try it. The shop is available in eleven languages, and some translations aren't finished.</p>
 
-  <section class="wrap sec">
-    <div class="rail"><b>03</b>Installing</div>
-    <div>
-      <h2>Straight from the shop</h2>
-      <p>Install the patched WAD once, then browse the catalog on the Wii and install titles from the shop. It talks to Shroombrew's server instead of Nintendo's, so official WiiWare and Virtual Console titles, homebrew and Flash games all sit in one place.</p>
-      <dl class="spec-list">
-        <div><dt>Catalog</dt><dd>Official WiiWare and Virtual Console games, homebrew and Flash games</dd></div>
-        <div><dt>Languages</dt><dd>Eleven languages; some translations are still in progress</dd></div>
-        <div><dt>Works on</dt><dd>Original Wii. vWii on Wii U is untested, so back up first.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="wrap sec">
-    <div class="rail"><b>04</b>Credits</div>
-    <div>
-      <h2>Whose work this is built on</h2>
-      <p>The shop's look comes from wiishopchannel.net by Nathan, used with permission. The homebrew catalog comes from the Open Shop Channel. The server started from WiiSOAP. Shroombrew is free, and if anyone charged you for it you were scammed.</p>
-      <dl class="spec-list">
-        <div><dt>License</dt><dd>AGPL-3.0-or-later</dd></div>
-        <div><dt>Source</dt><dd><a href="https://github.com/Markthegamer108/shroombrew">Markthegamer108/shroombrew</a></dd></div>
-      </dl>
-    </div>
-  </section>
+<h2>Credits</h2>
+<p>The look of the shop comes from Nathan's wiishopchannel.net, used with permission. The homebrew list comes from the Open Shop Channel. The server started out as WiiSOAP.</p>
+<p>Shroombrew is free. If someone charged you for it, you were scammed. The <a href="https://github.com/Markthegamer108/shroombrew">source code</a> is on GitHub (AGPL-3.0-or-later).</p>
 </main>
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__in">
-      <div class="footer__brand">
-        <a class="brand" href="/"><span class="brand__mark">M</span> Markthegamer108</a>
-        <p>Shroombrew, WiiWave, RAVage, RaspberrySoft and Nexarch. Independent hobby projects.</p>
-      </div>
-      <div class="footer__cols">
-        <div class="footer__col"><h3>Projects</h3>
-          <a href="/shroombrew-info/">Shroombrew</a><a href="/wiiwave/">WiiWave</a><a href="/ravage/">RAVage</a><a href="/#raspberrysoft">RaspberrySoft</a><a href="/#nexarch">Nexarch</a></div>
-        <div class="footer__col"><h3>Source</h3>
-          <a href="https://github.com/Markthegamer108/shroombrew">Shroombrew</a>
-          <a href="https://github.com/Markthegamer108/RAVage">RAVage</a>
-          <a href="https://github.com/Markthegamer108/nexarch">Nexarch</a>
-          <a href="https://github.com/Markthegamer108">All repositories</a></div>
-      </div>
-    </div>
-    <p class="footer__legal">Not affiliated with, endorsed by or connected to Nintendo, Ravensburger, Raspberry Pi or Microsoft. Wii, Mario Kart Wii, Nintendo WFC, tiptoi, Ravensburger, Raspberry Pi and Windows belong to their owners.</p>
-  </div>
+<footer class="small">
+<p>Not connected to Nintendo. Wii and Wii Shop Channel belong to Nintendo.</p>
 </footer>
+</div>
 </body>
 </html>

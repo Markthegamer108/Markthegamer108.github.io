@@ -3,291 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Markthegamer108: Shroombrew, WiiWave, RAVage, RaspberrySoft, Nexarch, Wii Internet Channel with TLS and Photo Channel 2.0</title>
-<meta name="description" content="Seven hobby projects: a Wii Shop revival, a Nintendo WFC revival, a tiptoi audio converter, Windows drivers for the Raspberry Pi 5, a chess engine, a modern-TLS Wii Internet Channel, and a patched Wii Photo Channel.">
-<meta name="theme-color" content="#0a0a0b">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light dark">
+<title>Markthegamer108: Shroombrew, RAVage and other projects</title>
+<meta name="description" content="My free-time projects: Shroombrew (a Wii Shop Channel revival), RAVage (mp3 to .rav for tiptoi pens), WiiWave, the Nexarch chess engine and more.">
+<link rel="canonical" href="https://markthegamer108.github.io/">
 <meta name="google-site-verification" content="6Ea1DqhIRltL9ntr0jAxRYeOnjuvdR1SQRA4jJZ0wN4">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a0a0b'/%3E%3Cpath d='M7 24V8h3.2l5.8 9.2L21.800 8H25v16h-3V13.400l-5.200 8.200h-1.600L10 13.400V24H7z' fill='%23ff6a3d'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://shop.shroombrew.org" crossorigin>
-<link rel="preconnect" href="https://api.github.com" crossorigin>
-<link rel="stylesheet" href="/site.css">
+<link rel="icon" type="image/png" sizes="96x96" href="/icon.png">
+<link rel="stylesheet" href="/site.css?v=2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Markthegamer108: Shroombrew, RAVage and other projects">
+<meta property="og:description" content="My free-time projects: Shroombrew (a Wii Shop Channel revival), RAVage (mp3 to .rav for tiptoi pens), WiiWave, the Nexarch chess engine and more.">
+<meta property="og:url" content="https://markthegamer108.github.io/">
 </head>
 <body>
-<header class="nav" id="nav">
-  <div class="wrap nav__in">
-    <a class="brand" href="/"><span class="brand__mark">M</span> Markthegamer108</a>
-    <nav class="nav__links" aria-label="Projects">
-      <a href="/shroombrew-info/">Shroombrew</a>
-      <a href="/wiiwave/">WiiWave</a>
-      <a href="/ravage/">RAVage</a>
-      <a class="nav__repo" href="https://github.com/Markthegamer108">GitHub ↗</a>
-    </nav>
-  </div>
-</header>
+<div class="page">
+<nav class="top" aria-label="Projects">
+  <a href="/" aria-current="page">Projects</a>
+  <a href="/shroombrew-info/">Shroombrew</a>
+  <a href="/wiiwave/">WiiWave</a>
+  <a href="/ravage/">RAVage</a>
+  <a href="https://github.com/Markthegamer108">GitHub</a>
+</nav>
+<main>
+<h1>Markthegamer108</h1>
+<p>These are the projects I work on in my free time. Most of them are for the Wii. Each one says how far along it is.</p>
 
-<main id="top">
-  <section class="wrap hero">
-    <h1>Multiple things I<br>built, <em>one</em> page for it all.</h1>
-    <p class="lede">Regardless of whether you're searching for a chess engine, a Wii Shop Channel, Wii WFC revivals, a raspberry pi windows port or even underrated kids' toys like the tiptoi pen, it's all here.</p>
-  </section>
+<h2 id="shroombrew"><a href="/shroombrew-info/">Shroombrew</a></h2>
+<p>A fan-made revival of the Wii Shop Channel. You install a patched channel on your Wii, and it talks to Shroombrew's server instead of Nintendo's. You can then browse the shop and download WiiWare, Virtual Console, homebrew and Flash games again. Wii Points are free.</p>
+<p>It's online now. It is made for the original Wii; vWii on the Wii U is untested.<br>
+<a href="https://shroombrew.org/">Website</a>, <a href="https://shop.shroombrew.org/">shop preview</a>, <a href="https://shroombrew.org/status">server status</a>, <a href="https://github.com/Markthegamer108/shroombrew">source code</a> (Go, AGPL-3.0)</p>
 
-  <section class="wrap sec" id="shroombrew">
-    <div class="rail"><b>01</b>Wii</div>
-    <div>
-      <h2>Shroombrew</h2>
-      <p>Shroombrew is a fan-made revival of the Wii Shop Channel. The patched channel talks to Shroombrew's own server instead of Nintendo's, so a real Wii can browse the catalog and install titles again. The catalog has official WiiWare and Virtual Console games, homebrew and Flash games. Wii Points cards are made on the site, and there are community pages for friend codes, gifts and points history.</p>
-      <div class="repo-meta" data-repo="shroombrew">
-        <span class="repo-vis pub">Public</span>
-        <span><i class="lang" style="--lang:#00add8"></i>Go</span>
-        <span data-gh="license">AGPL-3.0</span>
-        <span>★ <b data-gh="stars">0</b></span>
-        <span>Updated <b data-gh="updated">15 Nov 2026</b></span>
-      </div>
-      <dl class="spec-list">
-        <div><dt>Built with</dt><dd>Go, PostgreSQL, a C forwarder for devkitPPC</dd></div>
-        <div><dt>Version</dt><dd>No tagged release yet; <code>main</code> is the current build (15 Nov 2026).</dd></div>
-        <div><dt>Status</dt><dd>Live. Built for the original Wii; vWii on Wii U is untested.</dd></div>
-        <div><dt>Server status</dt><dd><a class="status-pill" id="shroombrew-status" href="https://shroombrew.org/status.html" aria-live="polite"><i></i><span id="shroombrew-status-text">checking</span></a><span class="status-meta" id="shroombrew-status-meta"></span></dd></div>
-        <div><dt>Preview</dt><dd><a href="https://shop.shroombrew.org/">shop.shroombrew.org</a> — a preview of the new shop frontend</dd></div>
-        <div><dt>Source</dt><dd><a href="https://github.com/Markthegamer108/shroombrew">Markthegamer108/shroombrew</a></dd></div>
-      </dl>
-      <div class="acts"><a class="btn btn--solid" href="/shroombrew-info/">Read about it</a><a class="btn" href="https://github.com/Markthegamer108/shroombrew">Source</a></div>
-    </div>
-  </section>
+<h2 id="ravage"><a href="/ravage/">RAVage</a></h2>
+<p>Converts mp3, wav, m4a and flac files into the <code>.rav</code> files a Ravensburger tiptoi pen can play, and turns <code>.rav</code> files back into ogg. You can use it in the browser or download it for Windows, macOS and Linux.</p>
+<p>The desktop version works and has been tested on a 3203L pen. The browser version still needs a test on a real pen.<br>
+<a href="/ravage/">Open the converter</a>, <a href="https://github.com/Markthegamer108/RAVage">source code</a> (Python and JavaScript, MIT)</p>
 
-  <section class="wrap sec" id="wiiwave">
-    <div class="rail"><b>02</b>Nintendo WFC</div>
-    <div>
-      <h2>WiiWave</h2>
-      <p>WiiWave is a community revival for Nintendo WFC. It rewrites a disc image so the game talks to its own server instead of Nintendo's. Wii Chess is supported, Super Smash Bros. Brawl's patch is in testing, and Mario Kart Wii is next. The repo also has the weekly league, seasons and the server tooling behind them.</p>
-      <div class="repo-meta" data-repo="WiiWave">
-        <span class="repo-vis priv">Private</span>
-        <span><i class="lang" style="--lang:#3572a5"></i>Python</span>
-        <span>No license yet</span>
-        <span>Updated 28 Oct 2026</span>
-      </div>
-      <dl class="spec-list">
-        <div><dt>Built with</dt><dd>Python, SQLite, C for the Wii side</dd></div>
-        <div><dt>Status</dt><dd>Unfinished and actively developed. Wii Chess works; Brawl and Mario Kart Wii are still being tested.</dd></div>
-        <div><dt>Needs</dt><dd>A patched copy of a disc you own</dd></div>
-        <div><dt>Source</dt><dd>Private for now</dd></div>
-      </dl>
-      <div class="acts"><a class="btn btn--solid" href="/wiiwave/">Open WiiWave</a><button class="btn" type="button" id="wiiwave-read" aria-controls="wiiwave-read-note" aria-expanded="false">Read about it</button></div>
-      <p class="read-note" id="wiiwave-read-note" hidden>Nothing to see here! check back later!</p>
-    </div>
-  </section>
+<h2 id="wiiwave"><a href="/wiiwave/">WiiWave</a></h2>
+<p>A server for playing Wii games online now that Nintendo WFC is gone. Wii Chess works, Super Smash Bros. Brawl is being tested, and Mario Kart Wii is next. You need your own copy of the game, which gets patched.</p>
+<p>Not finished. The source code is private for now.</p>
 
-  <section class="wrap sec" id="ravage">
-    <div class="rail"><b>03</b>tiptoi</div>
-    <div>
-      <h2>RAVage</h2>
-      <p>Converts mp3, wav, m4a or flac into the <code>.rav</code> files a Ravensburger tiptoi pen plays, and decrypts stock ones back to ogg. The converter runs in the browser, so nothing is uploaded. There are desktop builds too.</p>
-      <div class="repo-meta" data-repo="RAVage">
-        <span class="repo-vis pub">Public</span>
-        <span><i class="lang" style="--lang:#3572a5"></i>Python</span>
-        <span data-gh="license">MIT</span>
-        <span>★ <b data-gh="stars">4</b></span>
-        <span>Forks <b data-gh="forks">2</b></span>
-        <span>Updated <b data-gh="updated">4 Nov 2026</b></span>
-      </div>
-      <dl class="spec-list">
-        <div><dt>Built with</dt><dd>Python, JavaScript, WebAssembly</dd></div>
-        <div><dt>Version</dt><dd>v0.1.2, the latest release (26 Aug 2026)</dd></div>
-        <div><dt>Status</dt><dd>Working. The desktop builds have been tested on a 3203L; the browser encoder still needs a physical pen test.</dd></div>
-        <div><dt>Tested on</dt><dd>A 3203L pen</dd></div>
-        <div><dt>Source</dt><dd><a href="https://github.com/Markthegamer108/RAVage">Markthegamer108/RAVage</a></dd></div>
-      </dl>
-      <div class="acts"><a class="btn btn--solid" href="/ravage/">Open RAVage</a></div>
-    </div>
-  </section>
+<h2 id="nexarch"><a href="https://github.com/Markthegamer108/nexarch">Nexarch</a></h2>
+<p>A chess engine I'm writing from scratch in C++20, with an NNUE network trained in Python. It learns from games graded by 32 other engines, Leela Chess Zero's training data and the Lichess evaluations. I want it to beat Stockfish 19 one day. It's not close yet: Gen 4 is 271 Elo stronger than Gen 3 and scored 20% against full-strength Stockfish 19 in a short, fast test. Gen 5 is being tested.</p>
+<p><a href="https://github.com/Markthegamer108/nexarch">Source code</a> (MIT; the helper that loads Lc0 is GPL-3.0). Everyone whose work it uses is listed in CREDITS.md.</p>
 
-  <section class="wrap sec" id="raspberrysoft">
-    <div class="rail"><b>04</b>Raspberry Pi</div>
-    <div>
-      <h2>RaspberrySoft</h2>
-      <p>Windows on a Raspberry Pi 5, built around the RP1 southbridge. It's a fleet of 20 KMDF drivers for the RP1 peripherals plus an imager that puts Windows 11 ARM64 on an SD card. The repo is private for now and slowly getting developed.</p>
-      <div class="repo-meta" data-repo="raspberrysoft-dev">
-        <span class="repo-vis priv">Private</span>
-        <span><i class="lang" style="--lang:#555555"></i>C</span>
-        <span>MIT</span>
-        <span>Updated 10 Nov 2026</span>
-      </div>
-      <dl class="spec-list">
-        <div><dt>Built with</dt><dd>C, KMDF/WDF, ACPI, Avalonia</dd></div>
-        <div><dt>Status</dt><dd>Under construction. The drivers build in CI and hardware bring-up is in progress.</dd></div>
-        <div><dt>License</dt><dd>MIT</dd></div>
-        <div><dt>Source</dt><dd>Private for now</dd></div>
-      </dl>
-      <div class="acts"><button class="btn" type="button" id="raspberrysoft-read" aria-controls="raspberrysoft-read-note" aria-expanded="false">Read about it</button></div>
-      <p class="read-note" id="raspberrysoft-read-note" hidden>Nothing to see here! check back later!</p>
-    </div>
-  </section>
+<h2 id="raspberrysoft">RaspberrySoft</h2>
+<p>Windows 11 on a Raspberry Pi 5. It has 20 drivers for the Pi's RP1 chip and a program that puts Windows on an SD card.</p>
+<p>The drivers compile, and I'm now getting them to run on the Pi. The source code is private for now.</p>
 
-  <section class="wrap sec" id="nexarch">
-    <div class="rail"><b>05</b>Chess</div>
-    <div>
-      <h2>Nexarch</h2>
-      <p>Nexarch is a chess engine built from scratch. It's alpha-beta with an NNUE evaluation, magic bitboards and the usual search tricks. Its networks learn from games graded by a panel of 32 engines, plus Leela Chess Zero's training data and the Lichess evaluations. The goal is to beat Stockfish 19. It's not there yet: Gen 4 is +271 Elo over Gen 3 and scored 20% against full-strength Stockfish 19 in a short fast test. Gen 5 is in testing.</p>
-      <div class="repo-meta" data-repo="nexarch">
-        <span class="repo-vis pub">Public</span>
-        <span><i class="lang" style="--lang:#3572a5"></i>Python</span>
-        <span>C++20</span>
-        <span data-gh="license">MIT</span>
-        <span>★ <b data-gh="stars">0</b></span>
-        <span>Updated <b data-gh="updated">22 Nov 2026</b></span>
-      </div>
-      <dl class="spec-list">
-        <div><dt>Built with</dt><dd>C++20, Python, NNUE</dd></div>
-        <div><dt>Status</dt><dd>In development. Gen 4 is the current network; Gen 5 is in testing.</dd></div>
-        <div><dt>License</dt><dd>MIT for the engine. The one grading helper that loads Lc0 is GPL-3.0, and the 32 grading engines run as separate programs with their own licenses.</dd></div>
-        <div><dt>Credits</dt><dd>32 grading engines, Leela Chess Zero, the Lichess evaluation database, and many tools and libraries. See CREDITS.md.</dd></div>
-        <div><dt>Source</dt><dd><a href="https://github.com/Markthegamer108/nexarch">Markthegamer108/nexarch</a></dd></div>
-      </dl>
-      <div class="acts"><a class="btn btn--solid" href="https://github.com/Markthegamer108/nexarch">Open on GitHub</a><a class="btn" href="https://github.com/Markthegamer108/nexarch#readme">Read the README</a></div>
-    </div>
-  </section>
+<h2 id="internet-channel-tls">Wii Internet Channel with TLS</h2>
+<p>The Wii's Internet Channel, patched so it can open today's HTTPS websites by itself, without a proxy. It supports TLS 1.2 and 1.3, checks certificates, and uses QuickJS for newer JavaScript.</p>
+<p>Works in Dolphin. Not tested on a real Wii yet, and the source code is private for now.</p>
 
-  <section class="wrap sec" id="internet-channel-tls">
-    <div class="rail"><b>06</b>Internet</div>
-    <div>
-      <h2>Wii Internet Channel with TLS</h2>
-      <p>Wii Internet Channel with its real Opera 9.30 engine patched to speak modern HTTPS. TLS 1.2/1.3 with verified certificates are handled in-engine, with no proxy or server in the final design, and a QuickJS bridge renders modern JavaScript. Work in progress: HTTPS with a real CA bundle and TLS 1.3 verified in Dolphin, QuickJS rendering modern pages. Real-console testing is still pending.</p>
-      <div class="repo-meta" data-repo="internet-channel-tls">
-        <span class="repo-vis priv">Private</span>
-        <span><i class="lang" style="--lang:#555555"></i>C</span>
-        <span>No license yet</span>
-        <span>Updated 22 Nov 2026</span>
-      </div>
-      <dl class="spec-list">
-        <div><dt>Built with</dt><dd>C, mbedTLS, QuickJS, Opera 9 engine</dd></div>
-        <div><dt>Status</dt><dd>Work in progress. Dolphin-verified; real-console testing pending.</dd></div>
-        <div><dt>Version</dt><dd>No tagged release yet; <code>main</code> is the current build (22 Nov 2026).</dd></div>
-        <div><dt>Source</dt><dd>Private for now</dd></div>
-      </dl>
-      <div class="acts"><button class="btn" type="button" id="internet-channel-tls-read" aria-controls="internet-channel-tls-read-note" aria-expanded="false">Read about it</button></div>
-      <p class="read-note" id="internet-channel-tls-read-note" hidden>Nothing to see here! check back later!</p>
-    </div>
-  </section>
-
-  <section class="wrap sec" id="photo-channel-2">
-    <div class="rail"><b>07</b>Photo</div>
-    <div>
-      <h2>Photo Channel 2.0</h2>
-      <p>Patched original Wii Photo Channel v3 with expanded image and video format support. The unchanged Nintendo UI can browse and view more 2D formats (PNG, BMP, TGA, GIF, WebP, TIFF, ICO and more), plus animated GIF/WebM/MP4/H.264 playback through the original movie player. Work in progress: Dolphin-verified up to v18, real-hardware verification still pending.</p>
-      <div class="repo-meta" data-repo="photo-channel-2">
-        <span class="repo-vis priv">Private</span>
-        <span><i class="lang" style="--lang:#f34b7d"></i>C++</span>
-        <span>No license yet</span>
-        <span>Updated 22 Nov 2026</span>
-      </div>
-      <dl class="spec-list">
-        <div><dt>Built with</dt><dd>C++, FFmpeg, libwebp, libvpx, stb_image</dd></div>
-        <div><dt>Status</dt><dd>Work in progress. Dolphin-verified up to v18; real-hardware verification pending.</dd></div>
-        <div><dt>Version</dt><dd>No tagged release yet; <code>main</code> is the current build (22 Nov 2026).</dd></div>
-        <div><dt>Source</dt><dd>Private for now</dd></div>
-      </dl>
-      <div class="acts"><button class="btn" type="button" id="photo-channel-2-read" aria-controls="photo-channel-2-read-note" aria-expanded="false">Read about it</button></div>
-      <p class="read-note" id="photo-channel-2-read-note" hidden>Nothing to see here! check back later!</p>
-    </div>
-  </section>
+<h2 id="photo-channel-2">Photo Channel 2.0</h2>
+<p>The Wii Photo Channel with support for more files: PNG, BMP, TGA, GIF, WebP, TIFF, ICO and others, plus GIF, WebM and MP4 videos in the original player. The menus are still Nintendo's.</p>
+<p>Works in Dolphin up to version 18. Not tested on a real Wii yet, and the source code is private for now.</p>
 </main>
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__in">
-      <div class="footer__brand">
-        <a class="brand" href="/"><span class="brand__mark">M</span> Markthegamer108</a>
-        <p>Shroombrew, WiiWave, RAVage, RaspberrySoft, Nexarch, Wii Internet Channel with TLS and Photo Channel 2.0. Independent hobby projects.</p>
-      </div>
-      <div class="footer__cols">
-        <div class="footer__col"><h3>Projects</h3>
-          <a href="/shroombrew-info/">Shroombrew</a><a href="/wiiwave/">WiiWave</a><a href="/ravage/">RAVage</a><a href="/#raspberrysoft">RaspberrySoft</a><a href="/#nexarch">Nexarch</a><a href="/#internet-channel-tls">Wii Internet Channel with TLS</a><a href="/#photo-channel-2">Photo Channel 2.0</a></div>
-        <div class="footer__col"><h3>Source</h3>
-          <a href="https://github.com/Markthegamer108/shroombrew">Shroombrew</a>
-          <a href="https://github.com/Markthegamer108/RAVage">RAVage</a>
-          <a href="https://github.com/Markthegamer108/nexarch">Nexarch</a>
-          <a href="https://github.com/Markthegamer108">All repositories</a></div>
-      </div>
-    </div>
-    <p class="footer__legal">Not affiliated with, endorsed by or connected to Nintendo, Ravensburger, Raspberry Pi or Microsoft. Wii, Mario Kart Wii, Nintendo WFC, tiptoi, Ravensburger, Raspberry Pi, Windows, Opera, Internet Channel and Photo Channel belong to their owners.</p>
-  </div>
+<footer class="small">
+<p>Not connected to Nintendo, Ravensburger, Raspberry Pi, Microsoft or Opera. Their names and products belong to them.</p>
 </footer>
-<script>
-(function () {
-  var pill = document.getElementById('shroombrew-status');
-  var text = document.getElementById('shroombrew-status-text');
-  var meta = document.getElementById('shroombrew-status-meta');
-  if (!pill || !text || !meta) return;
-
-  var pending = null;
-
-  function paint(ok, ms) {
-    pill.classList.remove('ok', 'bad');
-    pill.classList.add(ok ? 'ok' : 'bad');
-    text.textContent = ok ? 'online' : 'offline';
-    meta.textContent = ok
-      ? ms + ' ms · checked ' + new Date().toLocaleTimeString()
-      : 'last checked ' + new Date().toLocaleTimeString();
-  }
-
-  function check() {
-    if (pending) pending.abort();
-    var xhr = new XMLHttpRequest();
-    var started = Date.now();
-    pending = xhr;
-    xhr.open('GET', 'https://shop.shroombrew.org/healthz?t=' + started, true);
-    xhr.timeout = 8000;
-    xhr.onreadystatechange = function () {
-      if (xhr.readyState !== 4 || pending !== xhr) return;
-      pending = null;
-      paint(xhr.status === 200 && xhr.responseText.trim() === 'ok', Date.now() - started);
-    };
-    xhr.send();
-  }
-
-  check();
-  setInterval(function () { if (!document.hidden) check(); }, 10000);
-  document.addEventListener('visibilitychange', function () { if (!document.hidden) check(); });
-})();
-</script>
-<script>
-(function () {
-  var ids = ['wiiwave', 'internet-channel-tls', 'photo-channel-2', 'raspberrysoft'];
-  ids.forEach(function (id) {
-    var read = document.getElementById(id + '-read');
-    var note = document.getElementById(id + '-read-note');
-    if (!read || !note) return;
-    read.addEventListener('click', function () {
-      var open = note.hidden;
-      note.hidden = !open;
-      read.setAttribute('aria-expanded', String(open));
-    });
-  });
-})();
-</script>
-<script>
-(function () {
-  var repos = ['shroombrew', 'RAVage', 'nexarch'];
-  repos.forEach(function (repo) {
-    var root = document.querySelector('[data-repo="' + repo + '"]');
-    if (!root) return;
-    fetch('https://api.github.com/repos/Markthegamer108/' + repo, {
-      headers: { Accept: 'application/vnd.github+json' }
-    }).then(function (res) {
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      return res.json();
-    }).then(function (data) {
-      function set(name, value) {
-        var el = root.querySelector('[data-gh="' + name + '"]');
-        if (el && value != null) el.textContent = value;
-      }
-      set('stars', data.stargazers_count);
-      set('forks', data.forks_count);
-      set('license', data.license && data.license.spdx_id);
-      set('updated', new Date(data.pushed_at).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }));
-    }).catch(function () {});
-  });
-})();
-</script>
+</div>
 </body>
 </html>
